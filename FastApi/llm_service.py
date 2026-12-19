@@ -6,7 +6,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 from groq import AsyncGroq
 
-# Load .env from this file's directory
+# Load .env from this file's
 env_path = Path(__file__).with_name(".env")
 load_dotenv(env_path, override=True)
 
